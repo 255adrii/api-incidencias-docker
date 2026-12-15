@@ -1,0 +1,13 @@
+{
+  "name": "incidencias-api",
+  "version": "1.0.0",
+  "description": "API REST de incidencias del departamento de informática",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

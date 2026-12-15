@@ -1,0 +1,569 @@
+HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 553
+Connection: keep-alive
+X-Powered-By: Express
+Cache-Control: no-cache
+Vary: Accept
+ETag: W/"229-Atzj2NRVKRqYYJja23q/RVw2opo"
+
+[{"id":1,"titulo":"El proyector del aula 12 no enciende","descripcion":"Parpadea el piloto naranja y no da imagen.","estado":"abierta","prioridad":"alta","creada":"2026-12-01T08:15:00.000Z"},{"id":2,"titulo":"Sin conexión a la wifi en la biblioteca","descripcion":"Los portátiles ven la red pero no obtienen IP.","estado":"en curso","prioridad":"media","creada":"2026-12-02T10:40:00.000Z"},{"id":3,"titulo":"Cambiar el tóner de la impresora de secretaría","descripcion":"","estado":"resuelta","prioridad":"baja","creada":"2026-12-03T12:05:00.000Z"}]HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 191
+Connection: keep-alive
+X-Powered-By: Express
+Cache-Control: no-cache
+Vary: Accept
+ETag: W/"bf-xK3P0jwvD/CiW8qRtFv+7XCXe90"
+
+[{"id":1,"titulo":"El proyector del aula 12 no enciende","descripcion":"Parpadea el piloto naranja y no da imagen.","estado":"abierta","prioridad":"alta","creada":"2026-12-01T08:15:00.000Z"}]HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 200
+Connection: keep-alive
+X-Powered-By: Express
+Cache-Control: no-cache
+ETag: W/"c8-C4t/noEC1hHl3KU85AdVqF/inzA"
+
+{"id":2,"titulo":"Sin conexión a la wifi en la biblioteca","descripcion":"Los portátiles ven la red pero no obtienen IP.","estado":"en curso","prioridad":"media","creada":"2026-12-02T10:40:00.000Z"}HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 202
+Connection: keep-alive
+X-Powered-By: Express
+Cache-Control: no-cache
+Vary: Accept
+ETag: W/"ca-HKtRTKD31YVlCFxlBE3+EPQWdNE"
+
+[{"id":2,"titulo":"Sin conexión a la wifi en la biblioteca","descripcion":"Los portátiles ven la red pero no obtienen IP.","estado":"en curso","prioridad":"media","creada":"2026-12-02T10:40:00.000Z"}]HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 200
+Connection: keep-alive
+X-Powered-By: Express
+Cache-Control: no-cache
+ETag: W/"c8-C4t/noEC1hHl3KU85AdVqF/inzA"
+
+HTTP/1.1 204 No Content
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Connection: keep-alive
+X-Powered-By: Express
+Allow: GET, HEAD, POST, OPTIONS
+ETag: W/"a-bAsFyilMr4Ra1hIU5PyoyFRunpI"
+
+HTTP/1.1 204 No Content
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Connection: keep-alive
+X-Powered-By: Express
+Allow: GET, HEAD, PUT, PATCH, DELETE, OPTIONS
+ETag: W/"a-bAsFyilMr4Ra1hIU5PyoyFRunpI"
+
+HTTP/1.1 401 Unauthorized
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 61
+Connection: keep-alive
+X-Powered-By: Express
+WWW-Authenticate: Bearer realm="incidencias"
+ETag: W/"3d-S1PjkbtY+H+d5F8yN2BD+VUSe8M"
+
+{"error":"Falta el token. Inicia sesión en POST /api/login"}HTTP/1.1 201 Created
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 129
+Connection: keep-alive
+X-Powered-By: Express
+Location: /api/incidencias/4
+ETag: W/"81-yfblXDNQz4WQG/U4w1ClWPQXSMQ"
+
+{"id":4,"titulo":"Ordenador averiado","descripcion":"","estado":"abierta","prioridad":"alta","creada":"2026-12-15T15:57:47.523Z"}HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 129
+Connection: keep-alive
+X-Powered-By: Express
+Cache-Control: no-cache
+ETag: W/"81-yfblXDNQz4WQG/U4w1ClWPQXSMQ"
+
+{"id":4,"titulo":"Ordenador averiado","descripcion":"","estado":"abierta","prioridad":"alta","creada":"2026-12-15T15:57:47.523Z"}HTTP/1.1 400 Bad Request
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 51
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"33-cDM1phkSJmInlG1Sbxr53ZcO8ts"
+
+{"error":"Falta el campo obligatorio: descripcion"}HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 154
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"9a-VrANsEhhL+qspce21tOJfLb3quc"
+
+{"id":4,"titulo":"Ordenador averiado","descripcion":"El ordenador no enciende","estado":"abierta","prioridad":"media","creada":"2026-12-15T15:57:47.523Z"}HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 155
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"9b-zL7mCFItYJEtIN197xyanDOMAZo"
+
+{"id":4,"titulo":"Ordenador averiado","descripcion":"El ordenador no enciende","estado":"en curso","prioridad":"media","creada":"2026-12-15T15:57:47.523Z"}HTTP/1.1 201 Created
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 118
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"76-NoxyHsNnFoxqRGA70NTjAI6HJj0"
+
+{"id":3,"incidencia":4,"autor":"tecnico","texto":"Se está revisando el ordenador","fecha":"2026-12-15T15:57:47.593Z"}HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 120
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"78-t8Btxd7FwC8jrzjhzgRqLpjfipU"
+
+[{"id":3,"incidencia":4,"autor":"tecnico","texto":"Se está revisando el ordenador","fecha":"2026-12-15T15:57:47.593Z"}]HTTP/1.1 403 Forbidden
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 51
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"33-cozC7iBUocHE3l2kLQqU3d9AH5w"
+
+{"error":"Necesitas el rol admin (tienes tecnico)"}HTTP/1.1 204 No Content
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"a-bAsFyilMr4Ra1hIU5PyoyFRunpI"
+
+HTTP/1.1 404 Not Found
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 37
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"25-DYDh+bOxxRq+tMYijm3OzoDjvL0"
+
+{"error":"No existe la incidencia 4"}HTTP/1.1 400 Bad Request
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 53
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"35-NMk+4V5u2O4nrQLoIeVh+GEBvtg"
+
+{"error":"El id debe ser un número entero positivo"}HTTP/1.1 400 Bad Request
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 67
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"43-fwnneUIsF5HHi3VHx88qc/WOAEs"
+
+{"error":"Estado no válido. Valores: abierta, en curso, resuelta"}HTTP/1.1 401 Unauthorized
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 61
+Connection: keep-alive
+X-Powered-By: Express
+WWW-Authenticate: Bearer realm="incidencias"
+ETag: W/"3d-S1PjkbtY+H+d5F8yN2BD+VUSe8M"
+
+{"error":"Falta el token. Inicia sesión en POST /api/login"}HTTP/1.1 401 Unauthorized
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 39
+Connection: keep-alive
+X-Powered-By: Express
+WWW-Authenticate: Bearer realm="incidencias", error="invalid_token"
+ETag: W/"27-Mvg4Qw5evae4H57pkRVsaD3zAZg"
+
+{"error":"Token no válido o caducado"}HTTP/1.1 403 Forbidden
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 51
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"33-cozC7iBUocHE3l2kLQqU3d9AH5w"
+
+{"error":"Necesitas el rol admin (tienes tecnico)"}HTTP/1.1 404 Not Found
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 39
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"27-CkRFneORj5uDSX0e9IYL+z5ZeWw"
+
+{"error":"No existe la incidencia 999"}HTTP/1.1 404 Not Found
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 46
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"2e-fGK+VSMvMabYyBjbFF1W3o7sOuA"
+
+{"error":"Ruta no encontrada: /api/no-existe"}HTTP/1.1 405 Method Not Allowed
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 56
+Connection: keep-alive
+X-Powered-By: Express
+Allow: GET, HEAD, POST, OPTIONS
+ETag: W/"38-igd0l0/ply0j7ZWmIqBPEItPFfg"
+
+{"error":"Método PUT no permitido en /api/incidencias"}HTTP/1.1 405 Method Not Allowed
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 59
+Connection: keep-alive
+X-Powered-By: Express
+Allow: GET, HEAD, PUT, PATCH, DELETE, OPTIONS
+ETag: W/"3b-phweq3WEf/dVjwe0/OZ1gizjpOk"
+
+{"error":"Método POST no permitido en /api/incidencias/1"}HTTP/1.1 406 Not Acceptable
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 60
+Connection: keep-alive
+X-Powered-By: Express
+Cache-Control: no-cache
+Vary: Accept
+ETag: W/"3c-vWRwkTwwuPoS2TQfs7P0u8cH5F4"
+
+{"error":"Formatos disponibles: application/json, text/csv"}HTTP/1.1 415 Unsupported Media Type
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 68
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"44-/jv18UAQpS3CICMmvDQmk3RIRiQ"
+
+{"error":"El cuerpo debe ser JSON (Content-Type: application/json)"}HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: text/html
+Content-Length: 5957
+Last-Modified: Thu, 10 Dec 2026 23:00:00 GMT
+Connection: keep-alive
+ETag: "6b1b2ef0-1745"
+Accept-Ranges: bytes
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Incidencias · Departamento de Informática</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: #f4f6f9; color: #1f2933; }
+    header { background: #1f3a5f; color: #fff; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
+    header h1 { font-size: 20px; margin: 0; }
+    main { max-width: 980px; margin: 20px auto; padding: 0 16px; }
+    section { background: #fff; border-radius: 8px; padding: 16px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+    h2 { font-size: 16px; margin: 0 0 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 8px; border-bottom: 1px solid #e4e7eb; }
+    th { background: #dce6f0; }
+    .chip { padding: 2px 8px; border-radius: 10px; font-size: 12px; white-space: nowrap; }
+    .abierta { background: #fde2e1; color: #a61b1b; }
+    .en-curso { background: #fff3c4; color: #8d6100; }
+    .resuelta { background: #d9f2df; color: #1e6b34; }
+    .alta { font-weight: bold; color: #c0392b; }
+    input, select, button { font: inherit; padding: 6px 8px; border: 1px solid #c3cad3; border-radius: 4px; }
+    button { background: #1f3a5f; color: #fff; border: 0; cursor: pointer; }
+    button.peligro { background: #c0392b; }
+    form { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    #titulo { flex: 1; min-width: 220px; }
+    #mensaje { font-size: 14px; min-height: 20px; margin: 8px 0 0; }
+    .error { color: #c0392b; }
+    .ok { color: #1e6b34; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Incidencias · Departamento de Informática</h1>
+    <span id="sesion">Sin sesión</span>
+  </header>
+  <main>
+    <section>
+      <h2>Iniciar sesión</h2>
+      <form id="form-login">
+        <input id="usuario" placeholder="usuario" value="tecnico">
+        <input id="clave" type="password" placeholder="clave">
+        <button>Entrar</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Nueva incidencia</h2>
+      <form id="form-nueva">
+        <input id="titulo" placeholder="¿Qué ocurre?">
+        <select id="prioridad">
+          <option value="baja">baja</option><option value="media" selected>media</option><option value="alta">alta</option>
+        </select>
+        <button>Crear</button>
+      </form>
+      <p id="mensaje"></p>
+    </section>
+
+    <section>
+      <h2>Listado
+        <select id="filtro">
+          <option value="">todas</option><option>abierta</option><option>en curso</option><option>resuelta</option>
+        </select>
+      </h2>
+      <table>
+        <thead><tr><th>#</th><th>Título</th><th>Prioridad</th><th>Estado</th><th></th></tr></thead>
+        <tbody id="lista"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script>
+    let token = null;
+    const $ = (id) => document.getElementById(id);
+
+    function avisar(texto, ok) {
+      $("mensaje").textContent = texto;
+      $("mensaje").className = ok ? "ok" : "error";
+    }
+
+    // Todas las peticiones van a /api/... : el mismo origen que la página (Nginx las reenvía al backend)
+    async function api(metodo, ruta, cuerpo) {
+      const cabeceras = {};
+      if (cuerpo) cabeceras["Content-Type"] = "application/json";
+      if (token) cabeceras["Authorization"] = "Bearer " + token;
+      const r = await fetch("/api" + ruta, { method: metodo, headers: cabeceras, body: cuerpo ? JSON.stringify(cuerpo) : undefined });
+      // Si responde Nginx (502, 504…) el cuerpo es HTML, no JSON
+      const datos = r.status === 204 ? null : await r.json().catch(() => ({ error: r.statusText }));
+      if (!r.ok) throw new Error(`${r.status} · ${datos.error}`);
+      return datos;
+    }
+
+    async function cargar() {
+      const filtro = $("filtro").value;
+      const lista = await api("GET", "/incidencias" + (filtro ? "?estado=" + encodeURIComponent(filtro) : ""));
+      $("lista").innerHTML = "";
+      for (const i of lista) {
+        const fila = document.createElement("tr");
+        fila.innerHTML = `<td>${i.id}</td><td></td><td class="${i.prioridad}">${i.prioridad}</td>
+          <td><span class="chip ${i.estado.replace(" ", "-")}">${i.estado}</span></td>
+          <td><select><option>abierta</option><option>en curso</option><option>resuelta</option></select>
+              <button class="peligro">Borrar</button></td>`;
+        fila.children[1].textContent = i.titulo;
+        const sel = fila.querySelector("select");
+        sel.value = i.estado;
+        sel.onchange = () => api("PATCH", "/incidencias/" + i.id, { estado: sel.value })
+          .then(() => { avisar(`Incidencia ${i.id}: ${sel.value}`, true); cargar(); })
+          .catch((e) => { avisar(e.message); cargar(); });
+        fila.querySelector("button").onclick = () => api("DELETE", "/incidencias/" + i.id)
+          .then(() => { avisar(`Incidencia ${i.id} borrada`, true); cargar(); })
+          .catch((e) => avisar(e.message));
+        $("lista").appendChild(fila);
+      }
+    }
+
+    $("form-login").onsubmit = async (e) => {
+      e.preventDefault();
+      try {
+        const r = await api("POST", "/login", { usuario: $("usuario").value, clave: $("clave").value });
+        token = r.token;
+        $("sesion").textContent = `${r.usuario} (${r.rol})`;
+        avisar("Sesión iniciada", true);
+      } catch (err) { avisar(err.message); }
+    };
+
+    $("form-nueva").onsubmit = async (e) => {
+      e.preventDefault();
+      try {
+        const n = await api("POST", "/incidencias", { titulo: $("titulo").value, prioridad: $("prioridad").value });
+        avisar(`Creada la incidencia ${n.id}`, true);
+        $("titulo").value = "";
+        cargar();
+      } catch (err) { avisar(err.message); }
+    };
+
+    $("filtro").onchange = cargar;
+    cargar().catch((e) => avisar(e.message));
+  </script>
+</body>
+</html>
+HTTP/1.1 404 Not Found
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:57:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 46
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"2e-fGK+VSMvMabYyBjbFF1W3o7sOuA"
+
+{"error":"Ruta no encontrada: /api/no-existe"}HTTP/1.1 502 Bad Gateway
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:58:37 GMT
+Content-Type: text/html
+Content-Length: 157
+Connection: keep-alive
+
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx/1.27.5</center>
+</body>
+</html>
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Cache-Control: no-cache
+Vary: Accept
+Content-Type: application/json; charset=utf-8
+Content-Length: 553
+ETag: W/"229-Atzj2NRVKRqYYJja23q/RVw2opo"
+Date: Tue, 15 Dec 2026 15:58:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+[{"id":1,"titulo":"El proyector del aula 12 no enciende","descripcion":"Parpadea el piloto naranja y no da imagen.","estado":"abierta","prioridad":"alta","creada":"2026-12-01T08:15:00.000Z"},{"id":2,"titulo":"Sin conexión a la wifi en la biblioteca","descripcion":"Los portátiles ven la red pero no obtienen IP.","estado":"en curso","prioridad":"media","creada":"2026-12-02T10:40:00.000Z"},{"id":3,"titulo":"Cambiar el tóner de la impresora de secretaría","descripcion":"","estado":"resuelta","prioridad":"baja","creada":"2026-12-03T12:05:00.000Z"}]HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:58:38 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 553
+Connection: keep-alive
+X-Powered-By: Express
+Cache-Control: no-cache
+Vary: Accept
+ETag: W/"229-Atzj2NRVKRqYYJja23q/RVw2opo"
+
+[{"id":1,"titulo":"El proyector del aula 12 no enciende","descripcion":"Parpadea el piloto naranja y no da imagen.","estado":"abierta","prioridad":"alta","creada":"2026-12-01T08:15:00.000Z"},{"id":2,"titulo":"Sin conexión a la wifi en la biblioteca","descripcion":"Los portátiles ven la red pero no obtienen IP.","estado":"en curso","prioridad":"media","creada":"2026-12-02T10:40:00.000Z"},{"id":3,"titulo":"Cambiar el tóner de la impresora de secretaría","descripcion":"","estado":"resuelta","prioridad":"baja","creada":"2026-12-03T12:05:00.000Z"}]HTTP/1.1 304 Not Modified
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:58:38 GMT
+Connection: keep-alive
+X-Powered-By: Express
+Cache-Control: no-cache
+ETag: W/"bd-tz+SzyVhDKZkzecqGc5w82D/isA"
+
+HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:58:38 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 190
+Connection: keep-alive
+X-Powered-By: Express
+ETag: W/"be-RAjIUmu0xvas3wP//YC7cBSW4RA"
+
+{"id":1,"titulo":"El proyector del aula 12 no enciende","descripcion":"Parpadea el piloto naranja y no da imagen.","estado":"en curso","prioridad":"alta","creada":"2026-12-01T08:15:00.000Z"}HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:58:38 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 190
+Connection: keep-alive
+X-Powered-By: Express
+Cache-Control: no-cache
+ETag: W/"be-RAjIUmu0xvas3wP//YC7cBSW4RA"
+
+{"id":1,"titulo":"El proyector del aula 12 no enciende","descripcion":"Parpadea el piloto naranja y no da imagen.","estado":"en curso","prioridad":"alta","creada":"2026-12-01T08:15:00.000Z"}HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:58:38 GMT
+Content-Type: text/csv; charset=utf-8
+Content-Length: 315
+Connection: keep-alive
+X-Powered-By: Express
+Cache-Control: no-cache
+Vary: Accept
+ETag: W/"13b-aiNpjKiUs/ETaKlgx+Qb44VAQrs"
+
+id,titulo,estado,prioridad,creada
+"1","El proyector del aula 12 no enciende","en curso","alta","2026-12-01T08:15:00.000Z"
+"2","Sin conexión a la wifi en la biblioteca","en curso","media","2026-12-02T10:40:00.000Z"
+"3","Cambiar el tóner de la impresora de secretaría","resuelta","baja","2026-12-03T12:05:00.000Z"
+HTTP/1.1 406 Not Acceptable
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:58:38 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 60
+Connection: keep-alive
+X-Powered-By: Express
+Cache-Control: no-cache
+Vary: Accept
+ETag: W/"3c-vWRwkTwwuPoS2TQfs7P0u8cH5F4"
+
+{"error":"Formatos disponibles: application/json, text/csv"}HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:58:38 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 554
+Connection: keep-alive
+X-Powered-By: Express
+Cache-Control: no-cache
+Vary: Accept
+ETag: W/"22a-FZ7L+Zs9w06STyJkfztBO3zUwJk"
+
+
+Tamaño: 554 bytes
+HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:58:38 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Powered-By: Express
+Cache-Control: no-cache
+Vary: Accept
+ETag: W/"22a-FZ7L+Zs9w06STyJkfztBO3zUwJk"
+Content-Encoding: gzip
+
+
+Tamaño: 320 bytes
+HTTP/1.1 204 No Content
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:58:38 GMT
+Connection: keep-alive
+X-Powered-By: Express
+Access-Control-Allow-Origin: http://localhost:5500
+Vary: Origin
+Access-Control-Allow-Methods: GET, POST, PUT, PATCH, DELETE
+Access-Control-Allow-Headers: Content-Type, Authorization
+Access-Control-Max-Age: 600
+ETag: W/"a-bAsFyilMr4Ra1hIU5PyoyFRunpI"
+
+HTTP/1.1 204 No Content
+Server: nginx/1.27.5
+Date: Tue, 15 Dec 2026 15:58:38 GMT
+Connection: keep-alive
+X-Powered-By: Express
+Allow: GET, HEAD, POST, OPTIONS
+ETag: W/"a-bAsFyilMr4Ra1hIU5PyoyFRunpI"
+

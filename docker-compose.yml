@@ -1,0 +1,36 @@
+services:
+  backend:
+    build: ./backend
+    container_name: incidencias-backend
+    environment:
+      - PORT=3000
+      - CORS_ORIGEN=http://localhost:5500
+    ports:
+      - "3000:3000"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3000/api/salud"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+    networks:
+      - incidencias-net
+
+  nginx:
+    image: nginx:1.27-alpine
+    container_name: incidencias-nginx
+    ports:
+      - "8085:80"
+      - "8445:443"
+    volumes:
+      - ./nginx/conf.d:/etc/nginx/conf.d:ro
+      - ./nginx/certs:/etc/nginx/certs:ro
+      - ./web:/usr/share/nginx/html:ro
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - incidencias-net
+
+networks:
+  incidencias-net:
+    driver: bridge

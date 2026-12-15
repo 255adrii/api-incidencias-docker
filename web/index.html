@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Incidencias · Departamento de Informática</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: #f4f6f9; color: #1f2933; }
+    header { background: #1f3a5f; color: #fff; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
+    header h1 { font-size: 20px; margin: 0; }
+    main { max-width: 980px; margin: 20px auto; padding: 0 16px; }
+    section { background: #fff; border-radius: 8px; padding: 16px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+    h2 { font-size: 16px; margin: 0 0 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 8px; border-bottom: 1px solid #e4e7eb; }
+    th { background: #dce6f0; }
+    .chip { padding: 2px 8px; border-radius: 10px; font-size: 12px; white-space: nowrap; }
+    .abierta { background: #fde2e1; color: #a61b1b; }
+    .en-curso { background: #fff3c4; color: #8d6100; }
+    .resuelta { background: #d9f2df; color: #1e6b34; }
+    .alta { font-weight: bold; color: #c0392b; }
+    input, select, button { font: inherit; padding: 6px 8px; border: 1px solid #c3cad3; border-radius: 4px; }
+    button { background: #1f3a5f; color: #fff; border: 0; cursor: pointer; }
+    button.peligro { background: #c0392b; }
+    form { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    #titulo { flex: 1; min-width: 220px; }
+    #mensaje { font-size: 14px; min-height: 20px; margin: 8px 0 0; }
+    .error { color: #c0392b; }
+    .ok { color: #1e6b34; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Incidencias · Departamento de Informática</h1>
+    <span id="sesion">Sin sesión</span>
+  </header>
+  <main>
+    <section>
+      <h2>Iniciar sesión</h2>
+      <form id="form-login">
+        <input id="usuario" placeholder="usuario" value="tecnico">
+        <input id="clave" type="password" placeholder="clave">
+        <button>Entrar</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Nueva incidencia</h2>
+      <form id="form-nueva">
+        <input id="titulo" placeholder="¿Qué ocurre?">
+        <select id="prioridad">
+          <option value="baja">baja</option><option value="media" selected>media</option><option value="alta">alta</option>
+        </select>
+        <button>Crear</button>
+      </form>
+      <p id="mensaje"></p>
+    </section>
+
+    <section>
+      <h2>Listado
+        <select id="filtro">
+          <option value="">todas</option><option>abierta</option><option>en curso</option><option>resuelta</option>
+        </select>
+      </h2>
+      <table>
+        <thead><tr><th>#</th><th>Título</th><th>Prioridad</th><th>Estado</th><th></th></tr></thead>
+        <tbody id="lista"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script>
+    let token = null;
+    const $ = (id) => document.getElementById(id);
+
+    function avisar(texto, ok) {
+      $("mensaje").textContent = texto;
+      $("mensaje").className = ok ? "ok" : "error";
+    }
+
+    // Todas las peticiones van a /api/... : el mismo origen que la página (Nginx las reenvía al backend)
+    async function api(metodo, ruta, cuerpo) {
+      const cabeceras = {};
+      if (cuerpo) cabeceras["Content-Type"] = "application/json";
+      if (token) cabeceras["Authorization"] = "Bearer " + token;
+      const r = await fetch("/api" + ruta, { method: metodo, headers: cabeceras, body: cuerpo ? JSON.stringify(cuerpo) : undefined });
+      // Si responde Nginx (502, 504…) el cuerpo es HTML, no JSON
+      const datos = r.status === 204 ? null : await r.json().catch(() => ({ error: r.statusText }));
+      if (!r.ok) throw new Error(`${r.status} · ${datos.error}`);
+      return datos;
+    }
+
+    async function cargar() {
+      const filtro = $("filtro").value;
+      const lista = await api("GET", "/incidencias" + (filtro ? "?estado=" + encodeURIComponent(filtro) : ""));
+      $("lista").innerHTML = "";
+      for (const i of lista) {
+        const fila = document.createElement("tr");
+        fila.innerHTML = `<td>${i.id}</td><td></td><td class="${i.prioridad}">${i.prioridad}</td>
+          <td><span class="chip ${i.estado.replace(" ", "-")}">${i.estado}</span></td>
+          <td><select><option>abierta</option><option>en curso</option><option>resuelta</option></select>
+              <button class="peligro">Borrar</button></td>`;
+        fila.children[1].textContent = i.titulo;
+        const sel = fila.querySelector("select");
+        sel.value = i.estado;
+        sel.onchange = () => api("PATCH", "/incidencias/" + i.id, { estado: sel.value })
+          .then(() => { avisar(`Incidencia ${i.id}: ${sel.value}`, true); cargar(); })
+          .catch((e) => { avisar(e.message); cargar(); });
+        fila.querySelector("button").onclick = () => api("DELETE", "/incidencias/" + i.id)
+          .then(() => { avisar(`Incidencia ${i.id} borrada`, true); cargar(); })
+          .catch((e) => avisar(e.message));
+        $("lista").appendChild(fila);
+      }
+    }
+
+    $("form-login").onsubmit = async (e) => {
+      e.preventDefault();
+      try {
+        const r = await api("POST", "/login", { usuario: $("usuario").value, clave: $("clave").value });
+        token = r.token;
+        $("sesion").textContent = `${r.usuario} (${r.rol})`;
+        avisar("Sesión iniciada", true);
+      } catch (err) { avisar(err.message); }
+    };
+
+    $("form-nueva").onsubmit = async (e) => {
+      e.preventDefault();
+      try {
+        const n = await api("POST", "/incidencias", { titulo: $("titulo").value, prioridad: $("prioridad").value });
+        avisar(`Creada la incidencia ${n.id}`, true);
+        $("titulo").value = "";
+        cargar();
+      } catch (err) { avisar(err.message); }
+    };
+
+    $("filtro").onchange = cargar;
+    cargar().catch((e) => avisar(e.message));
+  </script>
+</body>
+</html>
