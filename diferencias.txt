@@ -1,0 +1,236 @@
+3c3
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+14c14
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+25c25
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+35c35
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+46c46
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+56c56
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+64c64
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+72c72
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+82c82
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+88c88
+< ETag: W/"81-yfblXDNQz4WQG/U4w1ClWPQXSMQ"
+---
+> ETag: W/"81-tfKhL2BcYlNP8g0v/pM3d4iZLwc"
+90c90
+< {"id":4,"titulo":"Ordenador averiado","descripcion":"","estado":"abierta","prioridad":"alta","creada":"2026-12-15T15:57:47.523Z"}HTTP/1.1 200 OK
+---
+> {"id":4,"titulo":"Ordenador averiado","descripcion":"","estado":"abierta","prioridad":"alta","creada":"2026-12-15T16:56:55.714Z"}HTTP/1.1 200 OK
+92c92
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+98c98
+< ETag: W/"81-yfblXDNQz4WQG/U4w1ClWPQXSMQ"
+---
+> ETag: W/"81-tfKhL2BcYlNP8g0v/pM3d4iZLwc"
+100c100
+< {"id":4,"titulo":"Ordenador averiado","descripcion":"","estado":"abierta","prioridad":"alta","creada":"2026-12-15T15:57:47.523Z"}HTTP/1.1 400 Bad Request
+---
+> {"id":4,"titulo":"Ordenador averiado","descripcion":"","estado":"abierta","prioridad":"alta","creada":"2026-12-15T16:56:55.714Z"}HTTP/1.1 400 Bad Request
+102c102
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+111c111
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+116c116
+< ETag: W/"9a-VrANsEhhL+qspce21tOJfLb3quc"
+---
+> ETag: W/"9a-bXujmx8rNrGWuibMljrfx63pXAA"
+118c118
+< {"id":4,"titulo":"Ordenador averiado","descripcion":"El ordenador no enciende","estado":"abierta","prioridad":"media","creada":"2026-12-15T15:57:47.523Z"}HTTP/1.1 200 OK
+---
+> {"id":4,"titulo":"Ordenador averiado","descripcion":"El ordenador no enciende","estado":"abierta","prioridad":"media","creada":"2026-12-15T16:56:55.714Z"}HTTP/1.1 200 OK
+120c120
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+125c125
+< ETag: W/"9b-zL7mCFItYJEtIN197xyanDOMAZo"
+---
+> ETag: W/"9b-2jjkzjeeuZ/qMjfJqDc8sRaUwJM"
+127c127
+< {"id":4,"titulo":"Ordenador averiado","descripcion":"El ordenador no enciende","estado":"en curso","prioridad":"media","creada":"2026-12-15T15:57:47.523Z"}HTTP/1.1 201 Created
+---
+> {"id":4,"titulo":"Ordenador averiado","descripcion":"El ordenador no enciende","estado":"en curso","prioridad":"media","creada":"2026-12-15T16:56:55.714Z"}HTTP/1.1 201 Created
+129c129
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+134c134
+< ETag: W/"76-NoxyHsNnFoxqRGA70NTjAI6HJj0"
+---
+> ETag: W/"76-x/go6lzW4jdf8IZdhqPCi4FWRMg"
+136c136
+< {"id":3,"incidencia":4,"autor":"tecnico","texto":"Se está revisando el ordenador","fecha":"2026-12-15T15:57:47.593Z"}HTTP/1.1 200 OK
+---
+> {"id":3,"incidencia":4,"autor":"tecnico","texto":"Se está revisando el ordenador","fecha":"2026-12-15T16:56:55.778Z"}HTTP/1.1 200 OK
+138c138
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+143c143
+< ETag: W/"78-t8Btxd7FwC8jrzjhzgRqLpjfipU"
+---
+> ETag: W/"78-Yi/BOm3cEyNG6PD6ggCVKf/uTCE"
+145c145
+< [{"id":3,"incidencia":4,"autor":"tecnico","texto":"Se está revisando el ordenador","fecha":"2026-12-15T15:57:47.593Z"}]HTTP/1.1 403 Forbidden
+---
+> [{"id":3,"incidencia":4,"autor":"tecnico","texto":"Se está revisando el ordenador","fecha":"2026-12-15T16:56:55.778Z"}]HTTP/1.1 403 Forbidden
+147c147
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+156c156
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+163c163
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+172c172
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+181c181
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+190c190
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+200c200
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+210c210
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+219c219
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+228c228
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+237c237
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+247c247
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+257c257
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+268c268
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+277c277
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+427c427
+< Date: Tue, 15 Dec 2026 15:57:47 GMT
+---
+> Date: Tue, 15 Dec 2026 16:56:55 GMT
+434c434
+< {"error":"Ruta no encontrada: /api/no-existe"}HTTP/1.1 502 Bad Gateway
+---
+> {"error":"Ruta no encontrada: /api/no-existe"}HTTP/1.1 504 Gateway Time-out
+436c436
+< Date: Tue, 15 Dec 2026 15:58:37 GMT
+---
+> Date: Tue, 15 Dec 2026 16:58:06 GMT
+438c438
+< Content-Length: 157
+---
+> Content-Length: 167
+442c442
+< <head><title>502 Bad Gateway</title></head>
+---
+> <head><title>504 Gateway Time-out</title></head>
+444c444
+< <center><h1>502 Bad Gateway</h1></center>
+---
+> <center><h1>504 Gateway Time-out</h1></center>
+455c455
+< Date: Tue, 15 Dec 2026 15:58:38 GMT
+---
+> Date: Tue, 15 Dec 2026 16:58:08 GMT
+461c461
+< Date: Tue, 15 Dec 2026 15:58:38 GMT
+---
+> Date: Tue, 15 Dec 2026 16:58:08 GMT
+472c472
+< Date: Tue, 15 Dec 2026 15:58:38 GMT
+---
+> Date: Tue, 15 Dec 2026 16:58:08 GMT
+480c480
+< Date: Tue, 15 Dec 2026 15:58:38 GMT
+---
+> Date: Tue, 15 Dec 2026 16:58:08 GMT
+489c489
+< Date: Tue, 15 Dec 2026 15:58:38 GMT
+---
+> Date: Tue, 15 Dec 2026 16:58:08 GMT
+499c499
+< Date: Tue, 15 Dec 2026 15:58:38 GMT
+---
+> Date: Tue, 15 Dec 2026 16:58:08 GMT
+514c514
+< Date: Tue, 15 Dec 2026 15:58:38 GMT
+---
+> Date: Tue, 15 Dec 2026 16:58:08 GMT
+525c525
+< Date: Tue, 15 Dec 2026 15:58:38 GMT
+---
+> Date: Tue, 15 Dec 2026 16:58:08 GMT
+538c538
+< Date: Tue, 15 Dec 2026 15:58:38 GMT
+---
+> Date: Tue, 15 Dec 2026 16:58:08 GMT
+552c552
+< Date: Tue, 15 Dec 2026 15:58:38 GMT
+---
+> Date: Tue, 15 Dec 2026 16:58:08 GMT
+564c564
+< Date: Tue, 15 Dec 2026 15:58:38 GMT
+---
+> Date: Tue, 15 Dec 2026 16:58:08 GMT
